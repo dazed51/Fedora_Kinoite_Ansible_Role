@@ -1,0 +1,34 @@
+#List of software
+
+#dnf (layering of software)
+dnflayered:
+  - vlc
+  - tmux
+  - vim
+  - neovim
+  - chromium
+  - gnote
+  - alacritty
+  - ansible
+  - distrobox
+  - virt-manager
+  - virt-viewer
+  - ruby
+  - pamu2fcfg
+  - tailscale
+
+
+#install flatpak dep.
+#flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+#flatpaks
+flatsoftware:
+  - io.github.C_Yassin.FlameGet
+  - com.brave.Browser
+  - org.keepassxc.KeePassXC
+  - md.obsidian.Obsidian
+  - com.vscodium.codium
+  - org.ferdium.Ferdium
+  - io.freetubeapp.FreeTube
+  - io.podman_desktop.PodmanDesktop
+  - com.yubico.yubioath
+  - org.gnome.Showtime

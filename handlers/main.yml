@@ -1,0 +1,5 @@
+
+# handlers file for fedora-coreos-role
+- name: Reboot fedora immutable 
+  reboot:
+    msg:  "rebooting of machine after package install of overlay"

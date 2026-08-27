@@ -1,0 +1,25 @@
+
+# tasks file for fedora-coreos-role
+
+#install rpm-ostree packages
+
+- name: Install flatpak dependency
+  shell: flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+- name: Install ansible galaxy package
+  shell: ansible-galaxy collection install community.general
+
+- name: Install list of flatpaks
+  community.general.flatpak:
+    name: "{{ item }}"
+    state: present
+  loop: "{{ flatsoftware }}"
+
+- name: Install list of rpm-ostree packages
+  community.general.rpm_ostree_pkg:
+    name: "{{ item }}"
+    state: present
+  loop: "{{ dnflayered }}"
+  notify: Reboot fedora immutable
+
+
